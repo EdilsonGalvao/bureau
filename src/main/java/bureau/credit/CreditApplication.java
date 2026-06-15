@@ -1,13 +1,3 @@
 package bureau.credit;
 
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-
-@SpringBootApplication
-public class CreditApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(CreditApplication.class, args);
-	}
-
-}
+// Classe removida na migração para Quarkus — entry point é gerenciado pelo quarkus-maven-plugin
